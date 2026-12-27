@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.shadb/shadb-mcp",
+  "title": "ShaDB",
+  "description": "Search and verify 5.83M Japanese corporations from NTA, gBizINFO, and EDINET on shadb.com.",
+  "version": "0.1.0",
+  "websiteUrl": "https://shadb.com",
+  "icons": [{ "src": "https://shadb.com/icon-512.png", "mimeType": "image/png" }],
+  "repository": { "url": "https://github.com/n-asuy/shadb-mcp", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://shadb.com/mcp" }]
+}

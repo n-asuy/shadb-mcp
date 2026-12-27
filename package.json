@@ -1,0 +1,17 @@
+{
+  "name": "shadb-mcp",
+  "version": "0.1.0",
+  "mcpName": "com.shadb/shadb-mcp",
+  "description": "Read-only MCP server to search and verify 5.83M Japanese corporations from NTA, gBizINFO, and EDINET filings on shadb.com.",
+  "homepage": "https://shadb.com/connect",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "shadb-mcp": "./bin/shadb-mcp.mjs" },
+  "files": ["bin", "src", "server.json", "gemini-extension.json", "README.md", "LICENSE"],
+  "repository": { "type": "git", "url": "git+https://github.com/n-asuy/shadb-mcp.git" },
+  "scripts": {
+    "start": "node ./bin/shadb-mcp.mjs",
+    "test": "node --test ./tests/*.test.mjs"
+  }
+}

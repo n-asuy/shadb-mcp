@@ -1,0 +1,22 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        description: ShaDB API key for tool calls.
+      endpointUrl:
+        type: string
+        format: uri
+        default: https://shadb.com/mcp
+        description: Trusted ShaDB MCP endpoint.
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["bin/shadb-mcp.mjs"],
+      env: {
+        SHADB_API_KEY: config.apiKey || "",
+        SHADB_MCP_URL: config.endpointUrl || "https://shadb.com/mcp"
+      }
+    })

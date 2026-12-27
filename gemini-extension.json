@@ -1,0 +1,6 @@
+{
+  "name": "shadb-mcp",
+  "version": "0.1.0",
+  "description": "Search and verify 5.83M Japanese corporations from NTA, gBizINFO, and EDINET on shadb.com.",
+  "mcpServers": { "shadb": { "command": "node", "args": ["${extensionPath}/bin/shadb-mcp.mjs"] } }
+}

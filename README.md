@@ -1,6 +1,8 @@
 # ShaDB MCP
 
 [![n-asuy/shadb-mcp MCP server](https://glama.ai/mcp/servers/n-asuy/shadb-mcp/badges/score.svg)](https://glama.ai/mcp/servers/n-asuy/shadb-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-n-asuy-shadb-mcp-20163c5a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-n-asuy-shadb-mcp-20163c5a)
+
 
 Search and verify 5.83 million Japanese corporations on [ShaDB](https://shadb.com). Records draw on the National Tax Agency's Corporate Number Publication Site, gBizINFO and EDINET securities filings. Both tools are read-only.
 
